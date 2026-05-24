@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-import Sidebar from "../components/Sidebar";
+import Sidebar from "../components/SideBar";
 import BalanceCards from "../components/BalanceCards";
 import ExpenseForm from "../components/ExpenseForm";
 import TransactionList from "../components/TransactionList";
